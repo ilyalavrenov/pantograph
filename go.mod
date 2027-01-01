@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/stretchr/testify v1.12.1
-	github.com/urfave/cli/v3 v3.17.0
+	github.com/urfave/cli/v3 v3.17.1
 	go.yaml.in/yaml/v4 v4.0.0
 	golang.org/x/tools v0.54.0
 	oss.terrastruct.com/d2 v0.7.2
